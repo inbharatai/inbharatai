@@ -6,6 +6,7 @@
 
 <p>
   <a href="https://inbharat.ai"><img src="https://img.shields.io/badge/Website-inbharat.ai-FF9933?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://kathakitaab.com"><img src="https://img.shields.io/badge/KathaKitaab-Live%20Storybook-C2410C?style=for-the-badge&logo=bookstack&logoColor=white" alt="KathaKitaab"/></a>
   <a href="https://jakswarm.com"><img src="https://img.shields.io/badge/JAK%20Swarm-Public%20Beta-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="JAK Swarm"/></a>
   <a href="https://github.com/inbharatai/jak-shield"><img src="https://img.shields.io/badge/JAK%20Shield-Agent%20Safety-111827?style=for-the-badge&logo=shield&logoColor=white" alt="JAK Shield"/></a>
   <a href="https://github.com/inbharatai/phoring"><img src="https://img.shields.io/badge/Phoring-Decision%20Intelligence-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Phoring"/></a>
@@ -13,7 +14,7 @@
 
 <p>
   <img src="https://img.shields.io/github/followers/inbharatai?label=Followers&style=flat-square&color=0F766E" alt="Followers"/>
-  <img src="https://img.shields.io/badge/Public%20repos-13-FF9933?style=flat-square&logo=github&logoColor=white" alt="Public repositories"/>
+  <img src="https://img.shields.io/badge/Products%20%26%20tools-16+-FF9933?style=flat-square&logo=github&logoColor=white" alt="Products and tools"/>
   <img src="https://img.shields.io/badge/Focus-Agentic%20AI%20%7C%20Safety%20%7C%20Bharat-111827?style=flat-square" alt="Focus"/>
 </p>
 
@@ -33,7 +34,7 @@ We care about systems that work outside a demo:
 - multilingual and voice-first experiences for Bharat;
 - open-source foundations where transparency matters.
 
-We are intentionally careful with claims. Some projects are live, some are public beta, and some are research or reference implementations. The descriptions below reflect the public repositories and current product posture.
+We are intentionally careful with claims. Some projects are live, some are public beta, some have public repositories, and some are private product builds. The descriptions below reflect the current product posture.
 
 ---
 
@@ -41,6 +42,19 @@ We are intentionally careful with claims. Some projects are live, some are publi
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### [KathaKitaab](https://kathakitaab.com)
+
+**Interactive AI storybook for Indian epics and children’s stories.**
+
+KathaKitaab is a live 2.5D story experience where readers can tap characters and objects to branch stories in real time, with AI-generated scenes, narration, and music.
+
+**Core areas:** interactive storytelling, Indian epics, children’s learning, real-time branching, multimodal generation.
+
+[Website](https://kathakitaab.com)
+
+</td>
 <td width="50%" valign="top">
 
 ### [JAK Swarm](https://github.com/inbharatai/jak-swarm)
@@ -54,6 +68,8 @@ JAK turns plain-English tasks into planned, role-aware workflows with approval a
 [Website](https://jakswarm.com) · [Repository](https://github.com/inbharatai/jak-swarm)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [JAK Shield](https://github.com/inbharatai/jak-shield)
@@ -67,8 +83,6 @@ JAK Shield is the separate security layer for policy checks, PII handling, promp
 [Repository](https://github.com/inbharatai/jak-shield)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Phoring](https://github.com/inbharatai/phoring)
@@ -82,6 +96,8 @@ Phoring helps teams move from documents to structured reasoning: ingest material
 [Website](https://phoring.in) · [Repository](https://github.com/inbharatai/phoring)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [SocialFlow](https://github.com/inbharatai/SocialFlow)
@@ -95,23 +111,44 @@ SocialFlow focuses on planning, drafting, brand voice, image generation, and pla
 [Repository](https://github.com/inbharatai/SocialFlow)
 
 </td>
+<td width="50%" valign="top">
+
+### [InBharat AI](https://inbharat.ai)
+
+**Voice-first AI advisor and product surface for Bharat.**
+
+InBharat AI is the home surface for Bharat-first AI workflows, consulting, and product experiments across language, research, education, productivity, and automation.
+
+**Core areas:** multilingual UX, voice-first workflows, AI consulting, product prototyping, India-first access.
+
+[Website](https://inbharat.ai)
+
+</td>
 </tr>
 </table>
 
 ---
 
-## Public Portfolio
+## Products and Tools
 
 | Project | What it is | Current posture |
 |---|---|---|
-| [agent-arcade-gateway](https://github.com/inbharatai/agent-arcade-gateway) | Agent cockpit for observing, debugging, and controlling agent runs | Public prototype / reference implementation |
-| [OpenClaw-AI-CMO](https://github.com/inbharatai/OpenClaw-AI-CMO) | Local-first marketing workflow engine for solo builders | Public open-source project |
-| [sahaayakseva-public](https://github.com/inbharatai/sahaayakseva-public) | AI field-assistant concept for Anganwadi and community health workflows | Public health-tech concept |
-| [sahaayak-ai-public](https://github.com/inbharatai/sahaayak-ai-public) | Multilingual personal AI OS concept | Public concept / early product direction |
-| [uniassist.ai](https://github.com/inbharatai/uniassist.ai) | Education guidance product surface | Public project page |
-| [testsprep.in](https://github.com/inbharatai/testsprep.in) | AI test-prep product surface | Public project page |
-| [claude-skills](https://github.com/inbharatai/claude-skills) | Large skills collection for AI coding and automation workflows | Public reference collection |
-| [awesome-mcp-servers](https://github.com/inbharatai/awesome-mcp-servers) | MCP server collection | Public curated/reference repo |
+| [KathaKitaab](https://kathakitaab.com) | 2.5D AI storybook where characters and objects can branch the story in real time | Live product; private repo |
+| [JAK Swarm](https://jakswarm.com) | Closed-loop AI workflow operator for planned, approved, auditable agent work | Public beta; public repo |
+| [JAK Shield](https://github.com/inbharatai/jak-shield) | Agent safety gateway for policy checks, PII controls, prompt-injection defense, and approval boundaries | Public repo |
+| [Phoring](https://phoring.in) | Decision-intelligence system for documents, knowledge graphs, scenario simulations, and cited forecasts | Public repo |
+| [SocialFlow](https://github.com/inbharatai/SocialFlow) | Social-media workflow engine for planning, drafting, brand voice, image generation, and platform-aware automation | Public repo |
+| [InBharat AI](https://inbharat.ai) | Voice-first AI advisor and product surface for Bharat-first workflows | Live product; private repo |
+| [UniAssist.ai](https://uniassist.ai) | Education guidance surface for university discovery, applications, scholarships, and career planning | Live product surface; public project page |
+| [TestsPrep.in](https://testsprep.in) | AI test-prep surface for competitive exams, learning workflows, and student practice | Live product surface; public project page |
+| SwasthyaScore AI | Mobile-first bilingual NCD screening concept for obesity, diabetes, BP, and risk scoring | Private product build |
+| RHCF Seva | AI-powered field assistant for community health workers | Private product build |
+| [Sahaayak Seva](https://github.com/inbharatai/sahaayakseva-public) | Public-health field-assistant concept for Anganwadi and community workflows | Public concept repo |
+| [Sahaayak AI](https://github.com/inbharatai/sahaayak-ai-public) | Multilingual personal AI OS concept for voice, chat, OCR, notes, news, and reminders | Public concept repo |
+| [Agent Arcade](https://github.com/inbharatai/agent-arcade-gateway) | Agent cockpit for observing, debugging, and controlling agent runs across frameworks | Public prototype / reference implementation |
+| [OpenClaw AI CMO](https://github.com/inbharatai/OpenClaw-AI-CMO) | Local-first AI marketing workflow engine for solo builders | Public open-source project |
+| OpenClawFix | Installer/configuration helper for OpenClaw setup workflows | Private/internal tool |
+| [Claude Skills](https://github.com/inbharatai/claude-skills) | Skills collection for AI coding, local automation, research, and product-building workflows | Public reference collection |
 
 ---
 
@@ -162,6 +199,7 @@ If the problem is real and the workflow matters, we want to build the working ve
 
 <p>
   <a href="https://inbharat.ai">Website</a> ·
+  <a href="https://kathakitaab.com">KathaKitaab</a> ·
   <a href="https://github.com/inbharatai/jak-swarm">JAK Swarm</a> ·
   <a href="https://github.com/inbharatai/jak-shield">JAK Shield</a> ·
   <a href="https://github.com/inbharatai/phoring">Phoring</a> ·
