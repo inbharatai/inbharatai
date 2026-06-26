@@ -5,6 +5,12 @@
 ### We build practical AI systems that turn language, context, and workflows into useful software.
 
 <p>
+  <a href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/DPIIT-Recognised%20Startup%20India-FF6900?style=flat-square" alt="DPIIT Recognised — Startup India"/></a>
+  <br/>
+  <sub>Operated by <b>Uni Guru Technologies LLP</b> · Recognised by DPIIT under Startup India in <b>AI &amp; Machine Learning</b> · Certificate No. <b>DPIIP268963</b></sub>
+</p>
+
+<p>
   <a href="https://inbharat.ai"><img src="https://img.shields.io/badge/Website-inbharat.ai-FF9933?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://kathakitaab.com"><img src="https://img.shields.io/badge/KathaKitaab-Live%20Storybook-C2410C?style=for-the-badge&logo=bookstack&logoColor=white" alt="KathaKitaab"/></a>
   <a href="https://jakswarm.com"><img src="https://img.shields.io/badge/JAK%20Swarm-Public%20Beta-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="JAK Swarm"/></a>
@@ -165,6 +171,26 @@ InBharat AI is the home surface for Bharat-first AI workflows, consulting, and p
 
 ---
 
+## Recognition
+
+<p>
+  <a href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/DPIIT-Recognised%20Startup%20India-FF6900?style=for-the-badge" alt="DPIIT Recognised — Startup India"/></a>
+</p>
+
+InBharat AI is operated by **Uni Guru Technologies LLP**, recognised by the **Department for Promotion of Industry and Internal Trade (DPIIT)** under the **Startup India** programme in the **AI &amp; Machine Learning** category.
+
+| | |
+|---|---|
+| Legal entity | Uni Guru Technologies LLP |
+| Recognition | DPIIT-recognised startup (Startup India) |
+| Sector | AI &amp; Machine Learning |
+| Certificate No. | DPIIP268963 |
+| Programme | [Startup India](https://www.startupindia.gov.in) |
+
+This recognition applies to the legal entity behind InBharat AI. Individual products remain at their own maturity and posture as described above — entity-level recognition is not a per-product endorsement.
+
+---
+
 ## Technology Areas
 
 <p>
@@ -208,4 +234,4 @@ If the problem is real and the workflow matters, we want to build the working ve
 
 ---
 
-<sub>Last reviewed for claim accuracy: 2026-05-22.</sub>
+<sub>Last reviewed for claim accuracy: 2026-06-26.</sub>
