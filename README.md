@@ -6,7 +6,19 @@ We build software for people who switch languages, work from their phones and so
 
 [Visit InBharat AI](https://www.inbharat.ai) · [Browse projects](https://github.com/inbharatai?tab=repositories) · [Find a first contribution](https://github.com/inbharatai/UnoOne-Mobile/labels/good%20first%20issue)
 
-## Featured project
+## Featured projects
+
+### [UnoOne Power](https://github.com/inbharatai/UnoOne-Power)
+
+**Hardware-adaptive, model-agnostic personal AI for Windows.** Bring your own compatible GGUF. Run local AI on CPUs or supported GPUs, use MoE expert offloading on constrained hardware, and retain encrypted memory, knowledge and reusable skills across model changes.
+
+SmartDeploy manages hardware-aware model admission; SmartCore manages inference placement; SmartBridge connects local and approved cloud intelligence. The Universal Harness governs tool execution, and the Private Learning Engine supports consent-controlled QLoRA and evaluated adaptation.
+
+**Public beta** · Rust, Tauri, React and TypeScript · Windows x64
+
+[Download UnoOne Power](https://github.com/inbharatai/UnoOne-Power/releases/latest) · [Explore architecture and innovations](https://github.com/inbharatai/UnoOne-Power#readme) · [Get started](https://github.com/inbharatai/UnoOne-Power/blob/main/docs/START.md) · [Contribute](https://github.com/inbharatai/UnoOne-Power/blob/main/CONTRIBUTING.md)
+
+---
 
 <img align="left" src="./unoone-mobile.svg" alt="UnoOne Mobile" width="76" />
 
