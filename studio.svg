@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="348" viewBox="0 0 1320 348" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">InBharat AI</title><desc id="desc">Voice, local intelligence and safer agents. A saffron sun rises over teal sound waves.</desc>
+  <defs>
+    <linearGradient id="sky"><stop stop-color="#0a1925"/><stop offset="1" stop-color="#0b353d"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffcf8d"/><stop offset="1" stop-color="#ff773d"/></linearGradient>
+    <linearGradient id="sound"><stop stop-color="#102534"/><stop offset=".5" stop-color="#72efc5"/><stop offset="1" stop-color="#43c9d5"/></linearGradient>
+  </defs>
+  <rect width="1320" height="348" rx="25" fill="url(#sky)"/>
+  <g fill="none" stroke="#a6eddd" opacity=".18"><circle cx="993" cy="180" r="135"/><circle cx="993" cy="180" r="165"/><circle cx="993" cy="180" r="195"/><circle cx="993" cy="180" r="225"/><circle cx="993" cy="180" r="255"/></g>
+  <circle cx="993" cy="180" r="110" fill="url(#sun)"/>
+  <path fill="#0c323a" d="M570 315 C726 344 770 103 926 144 S1124 312 1380 52 V348 H570Z"/>
+  <g fill="none" stroke="url(#sound)" stroke-width="2.25">
+    <path d="M570 315 C726 344 770 103 926 144 S1124 312 1380 52" opacity="0.45"/>
+    <path d="M570 321 C726 336 770 119 926 152 S1124 315 1380 65" opacity="0.51"/>
+    <path d="M570 327 C726 328 770 135 926 160 S1124 318 1380 78" opacity="0.56"/>
+    <path d="M570 333 C726 320 770 151 926 168 S1124 321 1380 91" opacity="0.61"/>
+    <path d="M570 339 C726 312 770 167 926 176 S1124 324 1380 104" opacity="0.67"/>
+    <path d="M570 345 C726 304 770 183 926 184 S1124 327 1380 117" opacity="0.72"/>
+    <path d="M570 351 C726 296 770 199 926 192 S1124 330 1380 130" opacity="0.77"/>
+    <path d="M570 357 C726 288 770 215 926 200 S1124 333 1380 143" opacity="0.82"/>
+    <path d="M570 363 C726 280 770 231 926 208 S1124 336 1380 156" opacity="0.88"/>
+    <path d="M570 369 C726 272 770 247 926 216 S1124 339 1380 169" opacity="0.93"/>
+    <path d="M570 375 C726 264 770 263 926 224 S1124 342 1380 182" opacity="0.88"/>
+    <path d="M570 381 C726 256 770 279 926 232 S1124 345 1380 195" opacity="0.82"/>
+    <path d="M570 387 C726 248 770 295 926 240 S1124 348 1380 208" opacity="0.77"/>
+    <path d="M570 393 C726 240 770 311 926 248 S1124 351 1380 221" opacity="0.72"/>
+    <path d="M570 399 C726 232 770 327 926 256 S1124 354 1380 234" opacity="0.67"/>
+    <path d="M570 405 C726 224 770 343 926 264 S1124 357 1380 247" opacity="0.61"/>
+    <path d="M570 411 C726 216 770 359 926 272 S1124 360 1380 260" opacity="0.56"/>
+    <path d="M570 417 C726 208 770 375 926 280 S1124 363 1380 273" opacity="0.51"/>
+    <path d="M570 423 C726 200 770 391 926 288 S1124 366 1380 286" opacity="0.45"/>
+  </g>
+  <g fill="#f6fbf9" font-family="Arial,Helvetica,sans-serif">
+    <text x="66" y="78" fill="#90e5cb" font-weight="bold" font-size="18" letter-spacing="4">INDIA   /   ENGINEERING STUDIO</text>
+    <text x="61" y="191" font-size="105" letter-spacing="-5" font-weight="bold">InBharat <tspan fill="#ffb46e">AI</tspan></text>
+    <text x="68" y="262" font-size="30">Voice, on-device AI and safer agents</text>
+  </g>
+</svg>
